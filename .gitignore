@@ -1,0 +1,14 @@
+# Secrets et variables d'environnement
+.env
+.env.*
+*.env
+
+# Fichiers temporaires Office / Word
+~$*.docx
+~$*.xlsx
+
+# Système et Python
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
