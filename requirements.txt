@@ -1,0 +1,31 @@
+# Dépendances Python — MaintiDoc (Livrable 2)
+pymupdf>=1.24.0
+Pillow>=10.0.0
+numpy>=1.26.0
+psutil>=5.9.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# OCR local
+rapidocr-onnxruntime>=1.2.0
+easyocr>=1.7.0
+
+# Embeddings & CLIP multilingues (exécution locale)
+torch>=2.2.0
+sentence-transformers>=3.0.0
+open_clip_torch>=2.24.0
+transformers>=4.40.0
+
+# Base vectorielle Qdrant
+qdrant-client>=1.12.0
+
+# API & Interface
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.38.0
+httpx>=0.27.0
+
+# Tests & Rapport PDF
+pytest>=8.0.0
+fpdf2>=2.7.0

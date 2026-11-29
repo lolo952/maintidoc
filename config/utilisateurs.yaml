@@ -1,0 +1,35 @@
+# Utilisateurs fictifs et groupes d'accès pour le contrôle d'accès MaintiDoc (Livrable 2)
+# Aucun secret réel : authentification simulée par identifiant utilisateur / jeton de session.
+
+utilisateurs:
+  tech_pompes:
+    nom: "Karim Benali"
+    role: "Technicien de maintenance - Pompes"
+    groupes:
+      - techniciens_pompes
+    description: "Accès limité à la famille pompes centrifuges et aux photos associées."
+
+  tech_compresseurs:
+    nom: "Nadia El Amrani"
+    role: "Technicienne de maintenance - Compresseurs"
+    groupes:
+      - techniciens_compresseurs
+    description: "Accès limité à la famille compresseurs d'air (hors notes réservées aux responsables)."
+
+  resp_maintenance:
+    nom: "Leila Souiri"
+    role: "Responsable maintenance"
+    groupes:
+      - responsables
+      - techniciens_pompes
+      - techniciens_compresseurs
+    description: "Accès complet aux deux familles d'équipements et aux notes internes responsables."
+
+resp_maintenance:
+  nom: "Marwa Ouabaid"
+  role: "Responsable maintenance"
+  groupes:
+    - responsables
+    - techniciens_pompes
+    - techniciens_compresseurs
+  description: "Accès complet aux deux familles d'équipements et aux notes internes responsables."

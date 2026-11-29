@@ -1,0 +1,5 @@
+composant,option,qualite,temps,memoire,licence,decision
+OCR local,RapidOCR (ONNX PaddleOCR),16/18 valeurs critiques (sim. 42%),27.6 s (3 pages scannées),0.60 Go RSS,Apache 2.0,Retenu
+OCR local,EasyOCR (PyTorch CRNN),16/18 valeurs critiques (sim. 34%),183.6 s (3 pages scannées),4.71 Go RSS,Apache 2.0,Écarté
+Encodeur texte-image,clip-ViT-B-32-multilingual-v1 + clip-ViT-B-32,3/12 top-5 (4/12 top-10),89.1 s (593 images),4.29 Go RSS,Apache 2.0,Retenu
+Encodeur texte-image,OpenCLIP ViT-B-32 (laion2b_s34b_b79k),2/12 top-5 (3/12 top-10),103.7 s (593 images),3.75 Go RSS,MIT,Écarté

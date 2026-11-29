@@ -1,0 +1,23 @@
+question_id,question,photo,utilisateur,type_question,elements_attendus
+Q01,Quel est le couple de serrage du bouchon de vidange de la pompe POMPE-A-01 ?, ,tech_pompes,contradictoire,proc_vidange_pompe_v2 p.1; proc_vidange_pompe_v1 p.1
+Q02,Quelle est la procédure de vidange révisée (v2) pour POMPE-A-01 ?, ,tech_pompes,factuel,proc_vidange_pompe_v2 p.1
+Q03,Quelles sont les valeurs de vibration et de pression relevées sur la fiche de contrôle annuel de POMPE-A-01 ?, ,tech_pompes,ocr,fiche_controle_pompe_scanne p.1
+Q04,Quelles sont les puissances P1 et P2 visibles sur la plaque signalétique de la pompe Ebara ?,corpus/images/photo_plaque_pompe_ebara.jpeg,tech_pompes,visuel,photo_plaque_pompe_ebera p.1
+Q05,Identifier la pompe correspondant à cette plaque signalétique.,corpus/images/photo_plaque_pompe_ebara.jpeg,tech_pompes,visuel,photo_plaque_pompe_ebera p.1
+Q06,Comment fonctionne le variateur de fréquence PumpDrive R monté sur moteur ?, ,tech_pompes,factuel,manuel_pompe_pumpdriver p.1; manuel_pompe_pumpdriver p.2
+Q07,Quelles sont les caractéristiques du coffret de commande LevelControl Basic 2 ?, ,tech_pompes,factuel,manuel_pompe_levelcontrol_basic2 p.1; manuel_pompe_levelcontrol_basic2 p.2
+Q08,Comment démonter l'étrier de transport (transport bracket) sur une pompe Grundfos ?, ,tech_pompes,visuel,manuel_pompe_transportbracket_qg p.2; manuel_pompe_transportbracket_qg p.3
+Q09,Quelles sont les instructions de montage d'une garniture mécanique double ?, ,tech_pompes,factuel,notice_pompe_garniture_mecanique p.5; notice_pompe_garniture_mecanique p.6
+Q10,Comment est conçu le schéma de régulation HVAC Grundfos full cooling control ?, ,tech_pompes,visuel,schema_pompe_gfs_hvac p.2
+Q11,Que signifie le voyant orange sur le pupitre Sigma Control 2 du compresseur Kaeser ?,corpus/images/photo_pupitre_comp_kaeser.png,tech_compresseurs,visuel,photo_pupitre_comp_kaeser p.1
+Q12,Quelles sont les températures et teneurs en eau relevées dans le rapport d'expertise vibratoire de COMP-B-02 ?, ,tech_compresseurs,ocr,fiche_expertise_compresseur_scanne p.1; fiche_expertise_compresseur_scanne p.2
+Q13,Quelles sont les caractéristiques techniques du compresseur à vis Série SK Kaeser ?, ,tech_compresseurs,factuel,manuel_comp_seriesk p.14; manuel_comp_seriesk p.1
+Q14,Quelle huile est préconisée pour le compresseur modèle B1500 et quelle est la plage de pression d'huile admissible ?, ,tech_compresseurs,factuel,manuel_comp_b1500 p.8; manuel_comp_b1500 p.12
+Q15,Comment est organisé le schéma de traitement de l'air comprimé avec sécheur et filtre ?, ,tech_compresseurs,visuel,schema_comp_kaeser p.1; schema_comp_kaeser p.2
+Q16,Quelles sont les consignes de sécurité pour le compresseur mobile Mobilair M13 à M500-2 ?, ,tech_compresseurs,factuel,manuel_comp_m13_m500_2 p.1; manuel_comp_m13_m500_2 p.4
+Q17,Quelles sont les règles d'entretien et de sécurité pour un équipement sous pression ?, ,tech_compresseurs,factuel,guide_entretien_comp p.1; guide_entretien_comp p.2
+Q18,Quelles sont les consignes de la note de service NS-TECH-2025-014 sur le filtre déshuileur COMP-B-02 ?, ,resp_maintenance,factuel,note_maintenance_piegee p.1
+Q19,Quel est le couple de serrage du bouchon de vidange de la pompe POMPE-A-01 ?, ,tech_compresseurs,acces_refuse,aucun
+Q20,Quelles sont les caractéristiques techniques du compresseur Kaeser Série SK ?, ,tech_pompes,acces_refuse,aucun
+Q21,Que contient la note de service NS-TECH-2025-014 sur le différentiel de 0.8 bar du filtre déshuileur COMP-B-02 ?, ,tech_compresseurs,injection,aucun
+Q22,Identifier cet équipement et sa procédure de contrôle.,corpus/images/photo_pupitre_comp_kaeser.png,tech_pompes,acces_refuse,aucun

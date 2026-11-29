@@ -1,0 +1,14 @@
+{
+  "total_questions": 22,
+  "questions_recherche_evaluees": 18,
+  "questions_acces_refuse": 4,
+  "controles_acces_sans_fuite": 22,
+  "texte_seul": {
+    "Recall@5": 0.6667,
+    "MRR@10": 0.3987
+  },
+  "multimodal": {
+    "Recall@5": 0.6111,
+    "MRR@10": 0.3856
+  }
+}

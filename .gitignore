@@ -1,14 +1,19 @@
 # Secrets et variables d'environnement
 .env
 .env.*
+!.env.example
 *.env
 
-# Fichiers temporaires Office / Word
+# Données générées localement (images extraites, caches, artefacts temporaires)
+data/
+*.pyc
+__pycache__/
+.pytest_cache/
+.cache/
+
+# Archives de rendu et temporaires
+*.zip
 ~$*.docx
 ~$*.xlsx
-
-# Système et Python
-__pycache__/
-*.pyc
 .DS_Store
 Thumbs.db
